@@ -14,6 +14,8 @@
   <a href="https://bbsngg.github.io/tracegym/#results">Results</a>
 </p>
 
+<p align="center"><strong>Code coming soon</strong></p>
+
 **TraceGym turns an agent’s mistakes into executable training environments.** It recreates the decision that led to a failure in another task and uses that task’s original verifier to score the retry.
 
 [![An agent mistakes reading its own output for verification. TraceGym recreates the decision in another task and trains the agent with feedback from the verifier.](docs/tracegym-overview.webp)](https://bbsngg.github.io/tracegym/#overview)
@@ -36,10 +38,6 @@ TraceGym used **120 failed attempts** by Qwen3.6-27B to build **225 training env
 | Qwen3.5-4B | 17.2% | **20.2%** | +3.0 pp |
 
 Success rates cover five attempts per task for 27B and three for 4B. The [41 tasks that supplied failure evidence](https://bbsngg.github.io/tracegym/#overlap) account for most of the 27B gain. Training excluded the benchmark tasks themselves. Differences between TraceGym-27B and the [training controls](https://bbsngg.github.io/tracegym/#controls) were within trial-to-trial variation.
-
-## Code availability
-
-This repository contains the project overview and citation. Training code, datasets, and model weights are not included.
 
 ## Citation
 
