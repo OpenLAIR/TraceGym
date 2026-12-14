@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="226" viewBox="0 0 720 226" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal-Bench 2.1 success rates</title>
+  <desc id="desc">Qwen3.6-27B improves from 48.8% to 56.2%, a gain of 7.4 percentage points. Qwen3.5-4B improves from 17.2% to 20.2%, a gain of 3.0 points. The muted blue portion of each bar shows base success and green shows the increase, on a zero to 100 percent scale.</desc>
+  <style>
+    text { font: 600 23px Arial, Helvetica, sans-serif; fill: #102b50; letter-spacing: -.4px; font-variant-numeric: tabular-nums }
+    .key { font-size: 20px; font-weight: 500; fill: #375575 }
+    .gain { font-weight: 700; fill: #006a59; text-anchor: end }
+    .bar, .extra { transform-origin: 0 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .bar {animation: fill-in 12s -3s ease-in-out infinite both}
+      .extra {animation: fill-in 12s -1.85s ease-in-out infinite both}
+      @keyframes fill-in {0%,100%{transform:scaleX(0)} 10%,85%{transform:scaleX(1)}}
+    }
+  </style>
+  <rect width="720" height="226" rx="16" fill="#edf6ff"/>
+  <g transform="translate(28)">
+    <text x="0" y="36" class="key">Model</text>
+    <text x="344" y="36" text-anchor="middle" class="key">Base → TraceGym</text>
+    <text x="664" y="36" text-anchor="end" class="key">Gain</text>
+    <text y="81">Qwen3.6-27B</text>
+    <text x="344" y="81" text-anchor="middle">48.8% → 56.2%</text>
+    <text x="664" y="81" class="gain">+7.4 pp</text>
+    <text y="164">Qwen3.5-4B</text>
+    <text x="344" y="164" text-anchor="middle">17.2% → 20.2%</text>
+    <text x="664" y="164" class="gain">+3.0 pp</text>
+    <!-- 664 units span the full 0–100% scale. -->
+    <g transform="translate(0 99)">
+      <rect width="664" height="16" rx="4" fill="#d4e5f6"/>
+      <g class="bar">
+        <rect width="324.032" height="16" rx="3" fill="#346498"/>
+        <g transform="translate(324.032)"><rect class="extra" width="49.136" height="16" fill="#068272"/></g>
+      </g>
+    </g>
+    <g transform="translate(0 182)">
+      <rect width="664" height="16" rx="4" fill="#d4e5f6"/>
+      <g class="bar">
+        <rect width="114.208" height="16" rx="3" fill="#346498"/>
+        <g transform="translate(114.208)"><rect class="extra" width="19.92" height="16" fill="#068272"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

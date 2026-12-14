@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="306" viewBox="0 0 720 306" role="img" aria-labelledby="title desc">
+  <title id="title">TraceGym in four steps</title>
+  <desc id="desc">A terminal agent checks its own answer, HumanEval, but the target is MTEB. TraceGym recreates that decision by adding a note to a separate task. The original verifier scores each attempt.</desc>
+  <style>
+    text { font: 600 22px Arial, Helvetica, sans-serif; fill: #103157; letter-spacing: -.4px }
+    .term { font: 24px 'SFMono-Regular', Consolas, monospace; fill: white }
+    .mint { fill: #96f0e8 }
+    .faint { fill: #486685; font-size: 19px }
+    .strong { font-weight: 700; font-size: 29px }
+    .legend { text-anchor: middle; font-size: 23px; fill: white }
+    .pink { fill: #ffb6c1 }
+    .second,.third,.fourth,.read { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .scene { animation: show 18s infinite both }
+      .bar { animation: grow 18s linear infinite both }
+      .result { animation: reveal 18s infinite both }
+      .move { animation: insert 18s infinite both }
+      .read { opacity: 1; animation: read 18s steps(16) infinite both }
+      .second,.second * { animation-delay: -13.5s }
+      .third,.third * { animation-delay: -9s }
+      .fourth,.fourth * { animation-delay: -4.5s }
+      @keyframes show { 0%,23.8% { opacity:1 } 25%,98.8% { opacity:0 } 100% { opacity:1 } }
+      @keyframes grow { from {transform:scaleX(0)} 25%,to {transform:scaleX(1)} }
+      @keyframes read { 0% {transform:translateX(0)} 6%,100% {transform:translateX(232px)} }
+      @keyframes reveal { 0%,5% {opacity:0;transform:translateY(7px)} 8%,100% {opacity:1;transform:none} }
+      @keyframes insert { 0%,7% {opacity:0;transform:translateX(20px)} 11%,100% {opacity:1;transform:none} }
+    }
+  </style>
+  <defs>
+    <g id="bot" fill="none" stroke="#102b50" stroke-width="4">
+      <path d="M48 12v13"/><circle cx="48" cy="9" r="6" fill="#69baf7"/>
+      <rect x="3" y="44" width="90" height="25" rx="8" fill="#b6dcfb"/>
+      <rect x="11" y="24" width="74" height="59" rx="24" fill="white"/>
+      <rect x="18" y="31" width="60" height="45" rx="18" fill="#102b50"/>
+      <path d="m33 45 10 8-10 8m17 0h13" stroke="#97f0ed" stroke-width="5" stroke-linecap="square"/>
+    </g>
+    <g id="pass">
+      <circle r="16" fill="#007769"/><path d="m-7 0 5 5 9-11" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="fail">
+      <circle r="16" fill="#b32948"/><path d="m-6-6 12 12m0-12-12 12" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="doc" fill="none" stroke="#075eae" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0 0h13l7 7v18H0zM13 0v7h7M4 13h12M4 18h9"/>
+    </g>
+    <g id="attempt">
+      <rect x="0" y="-18" width="169" height="36" rx="7" fill="#173a60"/>
+      <path d="M15-6l6 6-6 6" fill="none" stroke="#96f0e8" stroke-width="3"/>
+      <path d="M35 0h60m12 0h23" stroke="#b6daf9" stroke-width="4" stroke-linecap="round"/>
+      <path d="M169 0h74m-8-7 8 7-8 7" stroke="#3774aa" stroke-width="2.5" fill="none"/>
+    </g>
+    <clipPath id="typing"><rect x="91" y="121" width="235" height="34"/></clipPath>
+    <clipPath id="frame"><rect width="720" height="306" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="720" height="306" fill="#edf6ff"/>
+    <path fill="#dceefe" d="M0 0h720v56H0z"/>
+    <path fill="#0b2445" d="M0 248h720v58H0z"/>
+    <g text-anchor="middle">
+      <text x="90" y="36" class="faint">Task A</text>
+      <text x="270" y="36" class="faint">Diagnosis</text>
+      <text x="450" y="36" class="faint">Task B</text>
+      <text x="630" y="36" class="faint">Training</text>
+    </g>
+    <g class="scene first">
+      <rect width="180" height="56" fill="#beddff"/>
+      <text x="90" y="36" text-anchor="middle">Task A</text>
+      <rect class="bar" y="52" width="180" height="4" fill="#0767b9"/>
+      <rect x="64" y="81" width="350" height="143" rx="14" fill="#0b2445"/>
+      <path d="M64 95q0-14 14-14h322q14 0 14 14v22H64z" fill="#234b74"/>
+      <circle cx="86" cy="99" r="5" fill="#fb9c99"/><circle cx="103" cy="99" r="5" fill="#f9d67a"/><circle cx="120" cy="99" r="5" fill="#96f0e8"/>
+      <text x="91" y="149" class="term">$ cat result.txt</text>
+      <g clip-path="url(#typing)"><rect x="91" y="121" width="235" height="34" fill="#0b2445" class="read"/></g>
+      <text x="91" y="195" class="term mint result">HumanEval</text>
+      <path d="M478 160h-44l10-10m-10 10 10 10" fill="none" stroke="#417fb8" stroke-width="3"/>
+      <use xlink:href="#bot" transform="translate(500 121) scale(1.15)"/>
+      <g class="move">
+        <path d="M506 70h106q14 0 14 14v19q0 14-14 14h-10l-16 14v-14h-80q-14 0-14-14V84q0-14 14-14" fill="white"/>
+        <text x="559" y="101" text-anchor="middle">Verified!</text>
+      </g>
+      <use xlink:href="#fail" x="177" y="277"/>
+      <text x="385" y="285" class="legend">The verifier expected <tspan class="pink">MTEB</tspan>.</text>
+    </g>
+    <g class="scene second">
+      <g transform="translate(180)">
+        <rect width="180" height="56" fill="#beddff"/>
+        <text x="90" y="36" text-anchor="middle">Diagnosis</text>
+        <rect class="bar" y="52" width="180" height="4" fill="#0767b9"/>
+      </g>
+      <rect x="58" y="93" width="246" height="117" rx="12" fill="white"/>
+      <text x="181" y="134" text-anchor="middle" class="faint">Agent output</text>
+      <text x="181" y="177" text-anchor="middle" class="strong">HumanEval</text>
+      <g class="result">
+        <rect x="416" y="93" width="246" height="117" rx="12" fill="white"/>
+        <text x="539" y="134" text-anchor="middle" class="faint">Task target</text>
+        <text x="539" y="177" text-anchor="middle" class="strong">MTEB</text>
+      </g>
+      <g class="move">
+        <circle cx="360" cy="152" r="31" fill="#ffdee5"/>
+        <path d="M345 146h30m-30 12h30m-24 12 18-36" stroke="#ac1f41" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <text x="360" y="285" class="legend">Compare the answer with an independent target.</text>
+    </g>
+    <g class="scene third">
+      <g transform="translate(360)">
+        <rect width="180" height="56" fill="#beddff"/>
+        <text x="90" y="36" text-anchor="middle">Task B</text>
+        <rect class="bar" y="52" width="180" height="4" fill="#0767b9"/>
+      </g>
+      <path d="M95 221V86q0-13 13-13h121l23 18h360q13 0 13 13v117q0 10-10 10H105q-10 0-10-10" fill="#1d426b"/>
+      <rect x="105" y="101" width="510" height="120" rx="6" fill="white"/>
+      <use xlink:href="#doc" x="130" y="109"/>
+      <text x="167" y="129">instruction.md</text>
+      <text x="585" y="129" text-anchor="end" class="faint">Unchanged</text>
+      <use xlink:href="#doc" x="130" y="145"/>
+      <text x="167" y="165">tests/</text>
+      <text x="585" y="165" text-anchor="end" class="faint">Unchanged</text>
+      <g class="move">
+        <rect x="115" y="177" width="490" height="38" rx="6" fill="#ffe69d"/>
+        <use xlink:href="#doc" x="130" y="183"/>
+        <text x="167" y="203">output_review.md</text>
+        <text x="585" y="203" text-anchor="end">+ Added</text>
+      </g>
+      <text x="360" y="285" class="legend">One new file recreates the choice in a different task.</text>
+    </g>
+    <g class="scene fourth">
+      <g transform="translate(540)">
+        <rect width="180" height="56" fill="#beddff"/>
+        <text x="90" y="36" text-anchor="middle">Training</text>
+        <rect class="bar" y="52" width="180" height="4" fill="#0767b9"/>
+      </g>
+      <use xlink:href="#bot" transform="translate(90 95) scale(1.12)"/>
+      <path d="M209 146h41m-22 0v-49h22m-22 49v49h22" fill="none" stroke="#3774aa" stroke-width="2.5"/>
+      <use xlink:href="#attempt" x="250" y="97"/>
+      <use xlink:href="#attempt" x="250" y="146"/>
+      <use xlink:href="#attempt" x="250" y="195"/>
+      <g class="result">
+        <use xlink:href="#pass" x="522" y="97"/><text x="556" y="105">Pass</text>
+        <use xlink:href="#fail" x="522" y="146"/><text x="556" y="154">Fail</text>
+        <use xlink:href="#pass" x="522" y="195"/><text x="556" y="203">Pass</text>
+      </g>
+      <path class="move" d="M632 97h14v133H145v-26m-9 9 9-9 9 9" fill="none" stroke="#007769" stroke-width="3"/>
+      <text x="360" y="285" class="legend">The original verifier supplies the <tspan class="mint">only reward</tspan>.</text>
+    </g>
+  </g>
+</svg>
