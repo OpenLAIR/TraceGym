@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use TraceGym in your research, please cite the paper."
+type: software
+title: TraceGym
+authors:
+  - {given-names: Dingjie, family-names: Song}
+  - {given-names: Yutong, family-names: Dai}
+  - {given-names: Kai, family-names: Mei}
+  - {given-names: Lichao, family-names: Sun}
+  - {given-names: Zeyuan, family-names: Chen}
+  - {given-names: Ran, family-names: Xu}
+repository-code: https://github.com/OpenLAIR/TraceGym
+url: https://bbsngg.github.io/tracegym/
+preferred-citation:
+  type: generic
+  title: "TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents"
+  authors:
+    - {given-names: Dingjie, family-names: Song}
+    - {given-names: Yutong, family-names: Dai}
+    - {given-names: Kai, family-names: Mei}
+    - {given-names: Lichao, family-names: Sun}
+    - {given-names: Zeyuan, family-names: Chen}
+    - {given-names: Ran, family-names: Xu}
+  year: 2026
+  url: https://bbsngg.github.io/tracegym/assets/tracegym-paper.pdf
