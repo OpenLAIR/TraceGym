@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="152" viewBox="0 0 960 152" fill="none" role="img" aria-labelledby="title">
+  <title id="title">TraceGym</title>
+  <rect width="960" height="152" rx="16" fill="#0b2445"/>
+  <!-- A failed check on the left becomes a verified result on the right. -->
+  <g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#284d72">
+      <path d="M0 36h84c40 0 32 40 72 40h100M0 116h84c40 0 32-40 72-40"/>
+      <path d="M960 36h-84c-40 0-32 40-72 40H704M960 116h-84c-40 0-32-40-72-40"/>
+    </g>
+    <path d="M0 76h256m-8-8 8 8-8 8" stroke="#7197c3"/>
+    <path d="M704 76h256" stroke="#78cdcd"/>
+    <g fill="#0b2445">
+      <circle cx="58" cy="76" r="6" stroke="#7197c3"/>
+      <circle cx="902" cy="76" r="6" stroke="#78cdcd"/>
+      <circle cx="168" cy="76" r="18" stroke="#ffadac"/>
+      <circle cx="792" cy="76" r="18" stroke="#97f0ed"/>
+    </g>
+    <path d="m162 70 12 12m0-12-12 12" stroke="#ffadac" stroke-width="3.5"/>
+    <path d="m783 76 6 6 12-13" stroke="#97f0ed" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(288 27)">
+    <path d="M48 12v13" stroke="#b6dcfb" stroke-width="4"/>
+    <circle cx="48" cy="9" r="6" fill="#69baf7"/>
+    <rect x="3" y="44" width="90" height="25" rx="8" fill="#b6dcfb"/>
+    <rect x="11" y="24" width="74" height="59" rx="24" fill="#fff" stroke="#0b2445" stroke-width="4"/>
+    <rect x="18" y="31" width="60" height="45" rx="18" fill="#102b50"/>
+    <path d="m33 45 10 8-10 8m17 0h13" stroke="#97f0ed" stroke-width="5" stroke-linecap="square"/>
+  </g>
+  <text x="397" y="100" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.7">TraceGym</text>
+</svg>

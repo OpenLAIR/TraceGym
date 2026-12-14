@@ -1,35 +1,45 @@
-# TraceGym
+<p align="center">
+  <a href="https://bbsngg.github.io/tracegym/"><img src="docs/tracegym-header.svg" width="100%" alt="TraceGym"></a>
+</p>
 
-**Failure-Driven Environment Synthesis for Training Terminal Agents**
+<p align="center">
+  <strong>Failure-Driven Environment Synthesis for Training Terminal Agents</strong><br>
+  Dingjie Song · Yutong Dai · Kai Mei · Lichao Sun · Zeyuan Chen · Ran Xu
+</p>
 
-Dingjie Song · Yutong Dai · Kai Mei · Lichao Sun · Zeyuan Chen · Ran Xu
+<p align="center">
+  <a href="https://bbsngg.github.io/tracegym/"><strong>Project page</strong></a> ·
+  <a href="https://bbsngg.github.io/tracegym/assets/tracegym-paper.pdf" title="Read the paper (PDF)">Paper</a> ·
+  <a href="https://bbsngg.github.io/tracegym/#overview">Demo</a> ·
+  <a href="https://bbsngg.github.io/tracegym/#results">Results</a>
+</p>
 
-[Project page](https://bbsngg.github.io/tracegym/) · [Paper (PDF)](https://bbsngg.github.io/tracegym/assets/tracegym-paper.pdf) · [Interactive example](https://bbsngg.github.io/tracegym/#overview) · [Results](https://bbsngg.github.io/tracegym/#results)
+**TraceGym turns an agent’s mistakes into executable training environments.** It recreates the decision that led to a failure in another task and uses that task’s original verifier to score the retry.
 
-TraceGym turns an agent’s mistakes into executable training environments. It recreates the decision that led to a failure in a different task and uses that task’s original verifier to score the agent’s next attempt.
+[![An agent mistakes reading its own output for verification. TraceGym recreates the decision in another task and trains the agent with feedback from the verifier.](docs/tracegym-overview.webp)](https://bbsngg.github.io/tracegym/#overview)
 
-**Code availability** — This repository currently contains the project overview and citation. Training code, datasets, and model weights are not included.
+## What would you check?
 
-## Learning to verify an answer
+An agent writes `HumanEval` to a file, reads it back, and declares success. The verifier expected `MTEB`. The agent confirmed what it wrote without checking whether the answer was right.
 
-An agent writes `HumanEval` to a file, reads it back, and declares success. The verifier expected `MTEB`. Reading the file confirmed what the agent wrote, but left the answer unchecked.
+TraceGym adds one file, `output_review.md`, to a different task. The note suggests checking that the output exists and parses. The agent has to decide whether to compare the contents with the target. The instructions and verifier stay unchanged.
 
-[![TraceGym diagnoses a self-check, recreates the decision in another task, and trains the agent using the original verifier.](docs/tracegym-overview.webp)](https://bbsngg.github.io/tracegym/#overview)
-
-TraceGym adds one file, `output_review.md`, to a separate task. The note suggests checking that the output exists and parses. The agent must still decide whether to check its contents against the target. The task instructions and verifier stay unchanged.
-
-[Explore how TraceGym selects tasks and validates each environment](https://bbsngg.github.io/tracegym/#method)
+[Try the decision yourself →](https://bbsngg.github.io/tracegym/#overview) &nbsp;·&nbsp; [See how tasks are built →](https://bbsngg.github.io/tracegym/#method)
 
 ## Terminal-Bench 2.1
 
-TraceGym used 120 failed attempts from Qwen3.6-27B to build 225 training environments from a separate task pool. Both models practiced on environments derived from the 27B model’s failures.
+TraceGym used **120 failed attempts** by Qwen3.6-27B to build **225 training environments** from a separate task pool. Both models practiced on environments derived from the 27B model’s failures.
 
-| Base model | Base success | TraceGym success | Gain | Attempts per task |
-| --- | ---: | ---: | ---: | ---: |
-| Qwen3.6-27B | 48.8% | **56.2%** | +7.4 pp | 5 |
-| Qwen3.5-4B | 17.2% | **20.2%** | +3.0 pp | 3 |
+| Model | Base | TraceGym | Gain |
+| :--- | ---: | ---: | ---: |
+| Qwen3.6-27B | 48.8% | **56.2%** | +7.4 pp |
+| Qwen3.5-4B | 17.2% | **20.2%** | +3.0 pp |
 
-The 41 benchmark tasks that supplied failure evidence account for most of the 27B gain. Training excluded the benchmark tasks themselves. Differences between TraceGym-27B and the training controls were within trial-to-trial variation. See the [benchmark overlap analysis](https://bbsngg.github.io/tracegym/#overlap) and [controls](https://bbsngg.github.io/tracegym/#controls).
+Success rates cover five attempts per task for 27B and three for 4B. The [41 tasks that supplied failure evidence](https://bbsngg.github.io/tracegym/#overlap) account for most of the 27B gain. Training excluded the benchmark tasks themselves. Differences between TraceGym-27B and the [training controls](https://bbsngg.github.io/tracegym/#controls) were within trial-to-trial variation.
+
+## Code availability
+
+This repository contains the project overview and citation. Training code, datasets, and model weights are not included.
 
 ## Citation
 
