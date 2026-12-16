@@ -4,14 +4,14 @@
 
 <p align="center">
   <strong>Failure-Driven Environment Synthesis for Training Terminal Agents</strong><br>
-  Dingjie Song · Yutong Dai · Kai Mei · Lichao Sun · Zeyuan Chen · Ran Xu
+  <a href="https://bbsngg.github.io/">Dingjie Song</a> · <a href="https://roth.rbind.io/">Yutong Dai</a> · <a href="https://dongyuanjushi.github.io/">Kai Mei</a> · <a href="https://lichao-sun.github.io/">Lichao Sun</a> · <a href="https://www.salesforce.com/blog/author/zeyuan-chen/">Zeyuan Chen</a> · <a href="https://www.salesforce.com/blog/author/ran-xu/">Ran Xu</a>
 </p>
 
 <p align="center">
   <a href="https://bbsngg.github.io/tracegym/"><strong>Project page</strong></a> ·
-  <a href="https://bbsngg.github.io/tracegym/assets/tracegym-paper.pdf" title="Read the paper (PDF)">Paper</a> ·
-  <a href="https://bbsngg.github.io/tracegym/#overview">Demo</a> ·
-  <a href="https://bbsngg.github.io/tracegym/#results">Results</a>
+  <a href="https://arxiv.org/abs/2612.23755">arXiv</a> ·
+  <a href="https://www.alphaxiv.org/abs/2612.23755">alphaXiv</a> ·
+  <a href="https://arxiv.org/pdf/2612.23755">PDF</a>
 </p>
 
 <p align="center"><strong>Code coming soon</strong></p>
@@ -23,8 +23,9 @@
 </p>
 
 <p align="center">
-  <a href="https://bbsngg.github.io/tracegym/#overview"><strong>Try the decision →</strong></a> &nbsp;·&nbsp;
-  <a href="https://bbsngg.github.io/tracegym/#method">See method</a>
+  <a href="https://bbsngg.github.io/tracegym/#overview"><strong>Try the demo →</strong></a> ·
+  <a href="https://bbsngg.github.io/tracegym/#method">Method</a> ·
+  <a href="https://bbsngg.github.io/tracegym/#results">Results</a>
 </p>
 
 <details>
@@ -63,10 +64,13 @@ We measured success over five attempts per task for 27B and three for 4B. Each b
 ## Citation
 
 ```bibtex
-@misc{song2026tracegym,
-  title        = {TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents},
-  author       = {Song, Dingjie and Dai, Yutong and Mei, Kai and Sun, Lichao and Chen, Zeyuan and Xu, Ran},
-  year         = {2026},
-  howpublished = {\url{https://bbsngg.github.io/tracegym/}}
+@misc{song2026tracegymfailuredrivenenvironmentsynthesis,
+  title = {TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents},
+  author = {Dingjie Song and Yutong Dai and Kai Mei and Lichao Sun and Zeyuan Chen and Ran Xu},
+  year = {2026},
+  eprint = {2612.23755},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2612.23755},
 }
 ```
