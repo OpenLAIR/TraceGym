@@ -3,15 +3,23 @@
 </p>
 
 <p align="center">
-  <strong>Failure-Driven Environment Synthesis for Training Terminal Agents</strong><br>
-  <a href="https://bbsngg.github.io/">Dingjie Song</a> · <a href="https://roth.rbind.io/">Yutong Dai</a> · <a href="https://dongyuanjushi.github.io/">Kai Mei</a> · <a href="https://lichao-sun.github.io/">Lichao Sun</a> · <a href="https://www.salesforce.com/blog/author/zeyuan-chen/">Zeyuan Chen</a> · <a href="https://www.salesforce.com/blog/author/ran-xu/">Ran Xu</a>
+  <strong>Failure-Driven Environment Synthesis for Training Terminal Agents</strong>
 </p>
 
 <p align="center">
-  <a href="https://bbsngg.github.io/tracegym/"><strong>Project page</strong></a> ·
-  <a href="https://arxiv.org/abs/2612.23755">arXiv</a> ·
-  <a href="https://www.alphaxiv.org/abs/2612.23755">alphaXiv</a> ·
-  <a href="https://arxiv.org/pdf/2612.23755">PDF</a>
+  <a href="https://bbsngg.github.io/"><img src="docs/tags/dingjie-song.svg" alt="Dingjie Song" height="30"></a>
+  <a href="https://roth.rbind.io/"><img src="docs/tags/yutong-dai.svg" alt="Yutong Dai" height="30"></a>
+  <a href="https://dongyuanjushi.github.io/"><img src="docs/tags/kai-mei.svg" alt="Kai Mei" height="30"></a>
+  <a href="https://lichao-sun.github.io/"><img src="docs/tags/lichao-sun.svg" alt="Lichao Sun" height="30"></a>
+  <a href="https://www.salesforce.com/blog/author/zeyuan-chen/"><img src="docs/tags/zeyuan-chen.svg" alt="Zeyuan Chen" height="30"></a>
+  <a href="https://www.salesforce.com/blog/author/ran-xu/"><img src="docs/tags/ran-xu.svg" alt="Ran Xu" height="30"></a>
+</p>
+
+<p align="center">
+  <a href="https://bbsngg.github.io/tracegym/"><img src="docs/tags/site.svg" alt="Project page" height="38"></a>
+  <a href="https://arxiv.org/abs/2612.23755"><img src="docs/tags/arxiv.svg" alt="arXiv" height="38"></a>
+  <a href="https://www.alphaxiv.org/abs/2612.23755"><img src="docs/tags/alpha.svg" alt="alphaXiv" height="38"></a>
+  <a href="https://arxiv.org/pdf/2612.23755"><img src="docs/tags/pdf.svg" alt="PDF" height="38"></a>
 </p>
 
 <p align="center"><strong>Code coming soon</strong></p>
@@ -23,9 +31,9 @@
 </p>
 
 <p align="center">
-  <a href="https://bbsngg.github.io/tracegym/#overview"><strong>Try the demo →</strong></a> ·
-  <a href="https://bbsngg.github.io/tracegym/#method">Method</a> ·
-  <a href="https://bbsngg.github.io/tracegym/#results">Results</a>
+  <a href="https://bbsngg.github.io/tracegym/#overview"><img src="docs/tags/demo.svg" alt="Demo" height="34"></a>
+  <a href="https://bbsngg.github.io/tracegym/#method"><img src="docs/tags/method.svg" alt="Method" height="34"></a>
+  <a href="https://bbsngg.github.io/tracegym/#results"><img src="docs/tags/results.svg" alt="Results" height="34"></a>
 </p>
 
 <details>
@@ -35,7 +43,9 @@ An agent writes `HumanEval` to a file, reads it back, and declares success. The 
 
 TraceGym adds one file, `output_review.md`, to a different task. The note suggests checking that the output exists and parses. The agent has to decide whether to compare the contents with the target. The instructions and verifier stay unchanged.
 
-[View the four steps side by side](docs/tracegym-overview.webp)
+<p align="center">
+  <a href="docs/tracegym-overview.webp"><img src="docs/tags/figure.svg" alt="View all four steps" height="34"></a>
+</p>
 
 </details>
 
@@ -47,7 +57,12 @@ TraceGym used **120 failed attempts** by Qwen3.6-27B to build **225 training env
   <a href="https://bbsngg.github.io/tracegym/#main-result"><img src="docs/tracegym-results.svg" width="100%" alt="Success rates. Qwen3.6-27B improves from 48.8% to 56.2%, up 7.4 percentage points. Qwen3.5-4B improves from 17.2% to 20.2%, up 3.0 points."></a>
 </p>
 
-The [41 benchmark tasks that supplied failure evidence](https://bbsngg.github.io/tracegym/#overlap) account for most of the 27B gain. Training excluded the benchmark tasks themselves. Differences between TraceGym-27B and the [training controls](https://bbsngg.github.io/tracegym/#controls) were within trial-to-trial variation.
+The 41 benchmark tasks that supplied failure evidence account for most of the 27B gain. Training excluded the benchmark tasks themselves. Differences between TraceGym-27B and the training controls were within trial-to-trial variation.
+
+<p align="center">
+  <a href="https://bbsngg.github.io/tracegym/#overlap"><img src="docs/tags/overlap.svg" alt="Task overlap" height="34"></a>
+  <a href="https://bbsngg.github.io/tracegym/#controls"><img src="docs/tags/controls.svg" alt="Training controls" height="34"></a>
+</p>
 
 <details>
 <summary><strong>Scores and evaluation protocol</strong></summary>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="30" viewBox="0 -2 75 30" role="img" aria-label="Kai Mei">
+  <rect x=".5" y=".5" width="74" height="25" rx="13" fill="#eaf3fc" stroke="#c7dbee"/>
+  <path d="M59 16.5l6.5-6.5m-5.7 0h5.7v5.7" fill="none" stroke="#34658b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="31.5" y="17.3125" fill="#143858" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle">Kai Mei</text>
+</svg>

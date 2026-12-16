@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="38" viewBox="0 -2 105 38" role="img" aria-label="PDF">
+  <rect x=".5" y=".5" width="104" height="33" rx="9" fill="#046e64" stroke="#13867a"/>
+  <g transform="translate(26 8) scale(0.9)" color="#ffffff" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M2.5 13v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13"/></g>
+  <text x="64.5" y="21.83" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">PDF</text>
+</svg>
